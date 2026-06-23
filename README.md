@@ -32,6 +32,8 @@ Learn Git and GitHub workflow.
 
 \- git push
 
+\- git fetch
+
 
 
 \## Key Learnings
