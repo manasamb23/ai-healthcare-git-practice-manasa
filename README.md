@@ -48,3 +48,5 @@ Learn Git and GitHub workflow.
 
 \- Merge process
 
+\- Understanding staging area 
+
