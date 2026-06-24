@@ -48,5 +48,7 @@ Learn Git and GitHub workflow.
 
 \- Merge process
 
-\- Understanding staging area 
+\- Understanding staging area
+
+\- Pull Request creation
 
